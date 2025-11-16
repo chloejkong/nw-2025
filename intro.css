@@ -1,0 +1,22 @@
+*{
+    font-family: 'Courier New', Courier, monospace;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.welcome{
+    text-align: center;
+    
+}
+
+.name-heading {
+    text-align: center;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.name{
+    text-align: center;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}

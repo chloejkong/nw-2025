@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="intro.css">
+        <title>
+            Title Here
+        </title>
+
+        <script>
+            function passValue() {
+                let input = document.getElementById("user-name").value;
+                sessionStorage.setItem('usersname', input);           
+            }
+        </script>
+    </head>
+    <body>
+        <div style="margin-bottom: 200px;"></div>
+        <h1 class="welcome">
+            Welcome to StudyBuddy
+        </h1>
+        </div>
+        <form>
+            <div style="text-align: center;">
+                <h5 class="name-heading">Please enter your name.</h5>
+                <input class="name" id="user-name" type="text" placeholder="Name"/>
+                <h5 class="name-heading">This is how your Buddy will address you.</h5>
+                <button class="submit-button" onclick="passValue()">Submit</button>
+            </div>
+        </form>
+    </body>
+</html>
