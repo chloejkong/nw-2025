@@ -9,7 +9,7 @@
         <script>
             function passValue() {
                 let input = document.getElementById("user-name").value;
-                sessionStorage.setItem('usersname', input);           
+                sessionStorage.setItem('usersname', input);         
             }
         </script>
     </head>
@@ -25,6 +25,7 @@
                 <input class="name" id="user-name" type="text" placeholder="Name"/>
                 <h5 class="name-heading">This is how your Buddy will address you.</h5>
                 <button class="submit-button" onclick="passValue()">Submit</button>
+                <a class="submit-button" href="./Stopwatch/stopwatch.html">Next</a>
             </div>
         </form>
     </body>
