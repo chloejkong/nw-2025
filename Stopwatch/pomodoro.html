@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <style>
+    body {
+        margin: 0;
+        min-height: 100vh;
+        background-image: url('Images/desert-spawn.png');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        overflow: hidden;
+    }
+    .buddy {
+        top: 70%;
+        left: 20%;
+        position: absolute;
+        transform: translate(-50%, -50%);
+    }
+
+    </style>
+    
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="pomostyle.css">
+    </head>
+
+    <body>
+        <button style="position:absolute; left:35%; top:8%; transform: translate(-50%, -50%); background:none; border: none; padding: 0; cursor: pointer;"> 
+            <img src="Images/Component 12.png">
+        </button>
+
+        <button onclick="location.href='stopwatch.html';" style="position:absolute; left:65%; top:8%; transform:translate(-50%,-50%); background:none; border:none; padding:0; cursor:pointer;">
+        <img src="Images/Component 13.png" alt="buttonpng" border="0" />
+        </button>
+
+
+        <p id="phase">Work</p>
+        <h2 id="time"> 25:00</h2>
+
+        <button id="start" class="img-button" style="position:absolute; left:59%; top:60%; transform: translate(-50%, -50%); background:none; border: none; padding: 0; cursor: pointer;"> 
+            <img src="Images/start-button.png" alt="Start">
+        </button>
+        <button id="pause" class="img-button" style="position:absolute; left:79%; top:60%; transform: translate(-50%, -50%); background:none; border: none; padding: 0; cursor: pointer;"> 
+            <img src="Images/stop-button.png" alt="Stop">
+        </button>
+        <button id="reset" class="img-button" style="position:absolute; left:69%; top:75%; transform: translate(-50%, -50%); background:none; border: none; padding: 0; cursor: pointer;"> 
+            <img src="Images/reset-button.png" alt="Reset">
+        </button>
+
+    
+
+        <img class=buddy src="Images/Component 1.png">
+
+        <script src="pomodoro.js"></script>
+
+    </body>
+</html>

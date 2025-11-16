@@ -1,8 +1,12 @@
 <html>
 
 <div id="topButtons">
-    <button class="top-button" id="pomodoroBtn">Pomodoro</button>
-    <button class="top-button" id="stopwatchBtn">Stopwatch</button>
+    <button class="top-button" id="pomodoroBtn" onclick="location.href='pomodoro.html';" style="position:absolute; left:35%; top:8%; transform:translate(-50%, -50%); background:none; border:none; padding:0; cursor:pointer;"> 
+      <img src="Images/Component 5.png" border="0">
+    </button>
+    <button class="top-button" id="stopwatchBtn" style="position:absolute; left:65%; top:8%; transform:translate(-50%, -50%); background:none; border:none; padding:0; cursor:pointer;"> 
+      <img src="Images/Component 4.png" border="0">
+    </button>
   </div>
   
 <head>
@@ -11,14 +15,22 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-   <div id="timer-container"></div>
+  <img class=buddy src="Images/studying-buddy.png">
+
+  <div id="timer-container"></div>
 
   <div id="display">0:00:000</div>
 
   <div id="buttons">
-    <button class="bottom-button" id="startBtn">Start</button>
-    <button class="bottom-button" id="stopBtn">Stop</button>
-    <button class="bottom-button" id="resetBtn">Reset</button>
+    <button class="bottom-button" id="startBtn" style="position:absolute; left:59%; top:60%; transform:translate(-50%, -50%); background:none; border:none; padding:0; cursor:pointer;"> 
+      <img src="Images/start-button.png" border="0">
+    </button>
+    <button class="bottom-button" id="stopBtn" style="position:absolute; left:79%; top: 60%; transform:translate(-50%, -50%); background:none; border:none; padding:0; cursor:pointer;">
+      <img src="Images/stop-button.png" border="0">
+    </button>
+    <button class="bottom-button" id="resetBtn" style="position:absolute; left:69%; top:75%; transform:translate(-50%, -50%); background:none; border:none; padding:0; cursor:pointer;">
+      <img src="Images/reset-button.png" border="0">
+    </button>
     
   </div>
 

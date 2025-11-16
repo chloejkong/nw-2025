@@ -1,0 +1,34 @@
+#display, #time {
+  position: absolute;
+  font-size: 50px;
+  font-weight: bold;
+  left: 64.5%;
+  top: 35%;
+
+}
+
+
+.top-button {
+  height: 50px;
+  width: 180px;
+  font-size: 18px;
+  margin-top: 50px;
+  margin-left: 20px;
+  margin-right: 20px;
+  font-weight: bold;
+}
+
+/* Center everything */
+body {
+  text-align: center;
+  font-family: sans-serif;
+
+}
+
+#phase {
+  position: absolute;
+  font-size: 22px;
+  font-weight: bold;
+  left: 67%;
+  top: 32%;
+}
